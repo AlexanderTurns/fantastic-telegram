@@ -1,0 +1,25 @@
+@import "tailwindcss";
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.nice-button{
+    position: relative;
+    width: max-content;
+}
+
+.nice-button::after{
+    content: '';
+    background: linear-gradient(to right,red,blue);
+    border-radius: 100px;
+    height: 4px;
+    width: 0;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.nice-button:hover::after{
+    width: 100%;
+    transition: 150ms;
+}
